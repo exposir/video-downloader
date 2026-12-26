@@ -1,5 +1,7 @@
 # **video-downloader**
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 "video-downloader" 是一款用于下载视频的工具。它可以从 YouTube、Vimeo 等网站下载视频，提供了简单易用的命令行界面，使用户能够轻松地指定要下载的视频的 URL 和下载文件的输出目录。此外，该工具支持多种视频格式和分辨率，用户可以选择最适合自己需要的质量。"video-downloader" 以其快速而可靠的性能，成为快速、高效下载视频的理想解决方案。
 
 ## **安装**
